@@ -1,0 +1,2 @@
+# SIGED-certificado-primaria-autenticacion-RIVS951011HDFVRR08
+RIVS951011HDFVRR08
